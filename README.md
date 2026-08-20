@@ -495,7 +495,7 @@ The comparison scripts report quantities including:
 
 The relative perplexity degradation is
 
-\[
+$$
 \Delta \mathrm{PPL}(\%)
 =
 100
@@ -504,7 +504,7 @@ The relative perplexity degradation is
 {\mathrm{PPL}_{\mathrm{Full}}}
 -1
 \right).
-\]
+$$
 
 ---
 
@@ -564,19 +564,19 @@ The five text domains are treated as the independent blocks for the Friedman ran
 
 For sufficiently long sequences, fixed-order AW-HQDEIM stores at most
 
-\[
+$$
 W+M
-\]
+$$
 
 active token positions per head.
 
-For a decoder with \(L\) layers, model dimension \(d\), and \(b\) bytes per KV scalar, the bounded active KV memory is
+For a decoder with $L$ layers, model dimension $d$, and $b$ bytes per KV scalar, the bounded active KV memory is
 
-\[
+$$
 \mathcal{M}_{\mathrm{KV}}
 =
 2bLd(W+M).
-\]
+$$
 
 For a sequence of length \(T\), the asymptotic active-cache ratio is approximately
 
