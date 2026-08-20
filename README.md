@@ -557,28 +557,19 @@ active token positions per head.
 For a decoder with $L$ layers, model dimension $d$, and $b$ bytes per KV scalar, the bounded active KV memory is
 
 $$
-\mathcal{M}_{\mathrm{KV}}
-=
-2bLd(W+M).
+\mathcal{M}_{\mathrm{KV}} = 2bLd(W+M).
 $$
 
 For a sequence of length $T$, the asymptotic active-cache ratio is approximately
 
 $$
-R_{\mathrm{KV}}
-=
-\frac{W+M}{T}.
+R_{\mathrm{KV}} = \frac{W+M}{T}.
 $$
 
 The corresponding memory saving is
 
 $$
-S_{\mathrm{KV}}
-=
-100
-\left(
-1-\frac{W+M}{T}
-\right)\%.
+S_{\mathrm{KV}}= 100 \left(1-\frac{W+M}{T}\right)\%.
 $$
 
 Full causal attention has cumulative attention complexity of approximately
@@ -651,7 +642,7 @@ Please replace the bibliographic information above with the final journal/confer
 **Ali Forootani**  
 Senior Member, IEEE  
 Max Planck Institute of Geoanthropology, Jena, Germany
-
+**Email**: `aliforootani@ieee.org, aliforootani@gea.mpg.de, aliforootani@gmail.com`
 ---
 
 ## License
