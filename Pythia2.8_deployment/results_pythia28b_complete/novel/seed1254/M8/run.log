@@ -1,0 +1,26 @@
+device: cpu
+loading frozen Hugging Face model: EleutherAI/pythia-2.8b
+Loading weights:   0%|          | 0/388 [00:00<?, ?it/s]Loading weights:  22%|██▏       | 86/388 [00:00<00:00, 788.04it/s]Loading weights:  45%|████▌     | 176/388 [00:00<00:00, 819.58it/s]Loading weights:  67%|██████▋   | 260/388 [00:00<00:00, 808.87it/s]Loading weights:  90%|████████▉ | 348/388 [00:00<00:00, 818.43it/s]Loading weights: 100%|██████████| 388/388 [00:00<00:00, 829.26it/s]
+'[Errno -3] Temporary failure in name resolution' thrown while requesting HEAD https://huggingface.co/EleutherAI/pythia-2.8b/resolve/main/generation_config.json
+Retrying in 1s [Retry 1/5].
+Pythia config: layers=32, heads=32, d_model=2560, head_dim=80, vocab=50304, max_seq_len=2048
+parameters: 2,775,208,960; trainable: 0
+Pythia tokenizer tokens: 4,096
+[compare] method=full         W=64 M=0
+          CE=3.331963 PPL=27.9932 KL=0.000e+00 active_save_cap=0.0%
+[compare] method=random       W=64 M=8
+          CE=3.781048 PPL=43.8620 KL=5.382e-01 active_save_cap=62.5%
+[compare] method=streamingllm W=64 M=8
+          CE=3.386616 PPL=29.5657 KL=4.269e-02 active_save_cap=62.5%
+[compare] method=h2o          W=64 M=8
+          CE=3.368893 PPL=29.0463 KL=3.114e-02 active_save_cap=62.5%
+[compare] method=snapkv       W=64 M=8
+          CE=3.384121 PPL=29.4921 KL=4.021e-02 active_save_cap=62.5%
+[compare] method=qdeim_kv_headwise W=64 M=8
+          CE=3.847761 PPL=46.8880 KL=5.561e-01 active_save_cap=62.5%
+[compare] method=aw_qdeim_kv_headwise W=64 M=8
+          CE=3.350595 PPL=28.5197 KL=1.248e-02 active_save_cap=62.5%
+[compare] method=adaptive_aw_hqdeim W=64 M=8
+          CE=3.388806 PPL=29.6305 KL=4.642e-02 active_save_cap=62.5% r_mean=3.24 logical_save=65.0%
+[adapter-check] full custom-step vs HF reference: KL=0.000e+00, logit_MSE=1.615e-09
+saved: results_pythia28b_complete/novel/seed1254/M8/kv_cache_comparison.csv

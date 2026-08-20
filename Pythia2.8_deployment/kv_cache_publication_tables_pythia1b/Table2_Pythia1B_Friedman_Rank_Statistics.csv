@@ -1,0 +1,4 @@
+Model,M,N datasets,N methods,Friedman χ²,p-value,Kendall W,Best mean-rank method,Best mean rank,HQ-DEIM mean rank,AW-HQDEIM mean rank,Adaptive AW-HQDEIM mean rank,Complete rank order
+Pythia-1B,8,5,7,27.2571,0.0001,0.9086,AW-HQDEIM,1.0,7.0,1.0,2.2,AW-HQDEIM (1.00) < Adaptive AW-HQDEIM (2.20) < H2O (3.60) < SnapKV (4.00) < StreamingLLM (4.20) < Random (6.00) < HQ-DEIM (7.00)
+Pythia-1B,16,5,7,26.0571,0.0002,0.8686,AW-HQDEIM,1.2,7.0,1.2,3.8,AW-HQDEIM (1.20) < SnapKV (2.40) < H2O (3.00) < Adaptive AW-HQDEIM (3.80) < StreamingLLM (4.80) < Random (5.80) < HQ-DEIM (7.00)
+Pythia-1B,32,5,7,25.0286,0.0003,0.8343,AW-HQDEIM,1.4,6.4,1.4,5.8,AW-HQDEIM (1.40) < SnapKV (2.00) < H2O (2.60) < StreamingLLM (4.80) < Random (5.00) < Adaptive AW-HQDEIM (5.80) < HQ-DEIM (6.40)

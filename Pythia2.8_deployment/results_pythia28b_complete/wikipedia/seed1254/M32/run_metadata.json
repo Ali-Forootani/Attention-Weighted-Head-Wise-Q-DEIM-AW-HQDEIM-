@@ -1,0 +1,9 @@
+{
+  "M": 32,
+  "W": 64,
+  "adaptive_min_rank": 1,
+  "adaptive_rom_eps": 0.01,
+  "model_name": "EleutherAI/pythia-2.8b",
+  "note_on_seeds": "Pythia-2.8B weights are fixed. Seeds affect stochastic cache policies (notably random reservoir), not model initialization/training.",
+  "seed": 1254
+}

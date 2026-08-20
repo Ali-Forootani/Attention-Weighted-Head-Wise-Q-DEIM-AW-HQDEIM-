@@ -1,0 +1,14 @@
+device: cpu
+loading frozen Hugging Face model: openai-community/gpt2
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 22407.57it/s]
+GPT-2 config: layers=12, heads=12, d_model=768, head_dim=64, vocab=50257, max_seq_len=1024
+parameters: 124,439,808; trainable: 0
+GPT-2 BPE tokens: 8,192
+[compare] method=full         W=64 M=0
+          CE=4.049827 PPL=57.3875 KL=0.000e+00 active_save_cap=0.0%
+[compare] method=aw_qdeim_kv_headwise W=64 M=32
+          CE=4.058501 PPL=57.8874 KL=5.241e-03 active_save_cap=50.0%
+[compare] method=adaptive_aw_hqdeim W=64 M=32
+          CE=4.124938 PPL=61.8640 KL=7.342e-02 active_save_cap=50.0% r_mean=2.95 logical_save=65.1%
+[adapter-check] full custom-step vs HF reference: KL=0.000e+00, logit_MSE=7.703e-09
+saved: /home/forootani/Documents/TUWS/Q-DEIM_KV/GPT2_deployment/results_gpt2_laptop_complete/epsilon_sweep_M32/seed_122/novel/eps_0p05/kv_cache_comparison.csv

@@ -1,0 +1,141 @@
+metric,direction,M,method,n_datasets,mean_rank,std_rank
+cross_entropy,lower,5.0,Random,5,7.0,0.0
+cross_entropy,lower,5.0,StreamingLLM,5,3.2,0.8366600265340756
+cross_entropy,lower,5.0,H2O,5,4.4,0.8944271909999159
+cross_entropy,lower,5.0,SnapKV,5,3.6,1.6733200530681511
+cross_entropy,lower,5.0,HQ-DEIM,5,6.0,0.0
+cross_entropy,lower,5.0,AW-HQDEIM,5,1.4,0.8944271909999159
+cross_entropy,lower,5.0,Adaptive AW-HQDEIM,5,2.4,0.8944271909999159
+cross_entropy,lower,8.0,Random,5,6.8,0.4472135954999579
+cross_entropy,lower,8.0,StreamingLLM,5,4.0,1.4142135623730951
+cross_entropy,lower,8.0,H2O,5,3.4,0.8944271909999159
+cross_entropy,lower,8.0,SnapKV,5,1.8,1.30384048104053
+cross_entropy,lower,8.0,HQ-DEIM,5,6.2,0.4472135954999579
+cross_entropy,lower,8.0,AW-HQDEIM,5,1.8,0.8366600265340756
+cross_entropy,lower,8.0,Adaptive AW-HQDEIM,5,4.0,1.0
+cross_entropy,lower,16.0,Random,5,6.2,0.4472135954999579
+cross_entropy,lower,16.0,StreamingLLM,5,2.8,1.0954451150103321
+cross_entropy,lower,16.0,H2O,5,3.2,0.4472135954999579
+cross_entropy,lower,16.0,SnapKV,5,1.4,0.5477225575051661
+cross_entropy,lower,16.0,HQ-DEIM,5,6.8,0.4472135954999579
+cross_entropy,lower,16.0,AW-HQDEIM,5,2.6,1.5165750888103102
+cross_entropy,lower,16.0,Adaptive AW-HQDEIM,5,5.0,0.0
+cross_entropy,lower,32.0,Random,5,6.2,0.8366600265340756
+cross_entropy,lower,32.0,StreamingLLM,5,4.0,0.0
+cross_entropy,lower,32.0,H2O,5,2.4,0.8944271909999159
+cross_entropy,lower,32.0,SnapKV,5,2.0,0.7071067811865476
+cross_entropy,lower,32.0,HQ-DEIM,5,6.6,0.5477225575051662
+cross_entropy,lower,32.0,AW-HQDEIM,5,1.6,0.8944271909999159
+cross_entropy,lower,32.0,Adaptive AW-HQDEIM,5,5.2,0.44721359549995787
+kl_full_to_method,lower,5.0,Random,5,7.0,0.0
+kl_full_to_method,lower,5.0,StreamingLLM,5,3.8,0.8366600265340756
+kl_full_to_method,lower,5.0,H2O,5,4.0,1.0
+kl_full_to_method,lower,5.0,SnapKV,5,3.8,1.6431676725154984
+kl_full_to_method,lower,5.0,HQ-DEIM,5,6.0,0.0
+kl_full_to_method,lower,5.0,AW-HQDEIM,5,1.6,0.8944271909999159
+kl_full_to_method,lower,5.0,Adaptive AW-HQDEIM,5,1.8,0.44721359549995804
+kl_full_to_method,lower,8.0,Random,5,6.8,0.4472135954999579
+kl_full_to_method,lower,8.0,StreamingLLM,5,4.0,1.4142135623730951
+kl_full_to_method,lower,8.0,H2O,5,3.4,0.8944271909999159
+kl_full_to_method,lower,8.0,SnapKV,5,2.0,1.224744871391589
+kl_full_to_method,lower,8.0,HQ-DEIM,5,6.2,0.4472135954999579
+kl_full_to_method,lower,8.0,AW-HQDEIM,5,1.6,0.8944271909999159
+kl_full_to_method,lower,8.0,Adaptive AW-HQDEIM,5,4.0,1.0
+kl_full_to_method,lower,16.0,Random,5,6.6,0.5477225575051662
+kl_full_to_method,lower,16.0,StreamingLLM,5,3.4,0.8944271909999159
+kl_full_to_method,lower,16.0,H2O,5,3.2,0.4472135954999579
+kl_full_to_method,lower,16.0,SnapKV,5,1.4,0.5477225575051661
+kl_full_to_method,lower,16.0,HQ-DEIM,5,6.4,0.5477225575051662
+kl_full_to_method,lower,16.0,AW-HQDEIM,5,2.0,1.224744871391589
+kl_full_to_method,lower,16.0,Adaptive AW-HQDEIM,5,5.0,0.0
+kl_full_to_method,lower,32.0,Random,5,6.4,0.5477225575051662
+kl_full_to_method,lower,32.0,StreamingLLM,5,3.4,1.3416407864998738
+kl_full_to_method,lower,32.0,H2O,5,3.0,0.0
+kl_full_to_method,lower,32.0,SnapKV,5,2.0,0.0
+kl_full_to_method,lower,32.0,HQ-DEIM,5,6.6,0.5477225575051662
+kl_full_to_method,lower,32.0,AW-HQDEIM,5,1.6,1.3416407864998738
+kl_full_to_method,lower,32.0,Adaptive AW-HQDEIM,5,5.0,0.0
+logit_mse,lower,5.0,Random,5,6.8,0.4472135954999579
+logit_mse,lower,5.0,StreamingLLM,5,3.4,1.140175425099138
+logit_mse,lower,5.0,H2O,5,2.8,1.7888543819998317
+logit_mse,lower,5.0,SnapKV,5,3.4,1.8165902124584952
+logit_mse,lower,5.0,HQ-DEIM,5,6.2,0.4472135954999579
+logit_mse,lower,5.0,AW-HQDEIM,5,2.4,1.3416407864998738
+logit_mse,lower,5.0,Adaptive AW-HQDEIM,5,3.0,1.4142135623730951
+logit_mse,lower,8.0,Random,5,6.8,0.4472135954999579
+logit_mse,lower,8.0,StreamingLLM,5,2.2,1.0954451150103321
+logit_mse,lower,8.0,H2O,5,2.4,0.8944271909999159
+logit_mse,lower,8.0,SnapKV,5,1.8,1.0954451150103324
+logit_mse,lower,8.0,HQ-DEIM,5,6.2,0.4472135954999579
+logit_mse,lower,8.0,AW-HQDEIM,5,4.2,1.3038404810405297
+logit_mse,lower,8.0,Adaptive AW-HQDEIM,5,4.4,0.5477225575051662
+logit_mse,lower,16.0,Random,5,7.0,0.0
+logit_mse,lower,16.0,StreamingLLM,5,2.8,1.3038404810405297
+logit_mse,lower,16.0,H2O,5,2.6,1.3416407864998738
+logit_mse,lower,16.0,SnapKV,5,2.4,1.3416407864998738
+logit_mse,lower,16.0,HQ-DEIM,5,5.8,0.44721359549995787
+logit_mse,lower,16.0,AW-HQDEIM,5,3.0,1.224744871391589
+logit_mse,lower,16.0,Adaptive AW-HQDEIM,5,4.4,1.9493588689617927
+logit_mse,lower,32.0,Random,5,6.8,0.44721359549995787
+logit_mse,lower,32.0,StreamingLLM,5,3.0,2.1213203435596424
+logit_mse,lower,32.0,H2O,5,2.6,1.51657508881031
+logit_mse,lower,32.0,SnapKV,5,2.8,0.8366600265340756
+logit_mse,lower,32.0,HQ-DEIM,5,5.0,1.8708286933869707
+logit_mse,lower,32.0,AW-HQDEIM,5,2.8,1.6431676725154984
+logit_mse,lower,32.0,Adaptive AW-HQDEIM,5,5.0,1.224744871391589
+memory_saving_percent,higher,5.0,Random,5,4.0,0.0
+memory_saving_percent,higher,5.0,StreamingLLM,5,4.0,0.0
+memory_saving_percent,higher,5.0,H2O,5,4.0,0.0
+memory_saving_percent,higher,5.0,SnapKV,5,4.0,0.0
+memory_saving_percent,higher,5.0,HQ-DEIM,5,4.0,0.0
+memory_saving_percent,higher,5.0,AW-HQDEIM,5,4.0,0.0
+memory_saving_percent,higher,5.0,Adaptive AW-HQDEIM,5,4.0,0.0
+memory_saving_percent,higher,8.0,Random,5,4.0,0.0
+memory_saving_percent,higher,8.0,StreamingLLM,5,4.0,0.0
+memory_saving_percent,higher,8.0,H2O,5,4.0,0.0
+memory_saving_percent,higher,8.0,SnapKV,5,4.0,0.0
+memory_saving_percent,higher,8.0,HQ-DEIM,5,4.0,0.0
+memory_saving_percent,higher,8.0,AW-HQDEIM,5,4.0,0.0
+memory_saving_percent,higher,8.0,Adaptive AW-HQDEIM,5,4.0,0.0
+memory_saving_percent,higher,16.0,Random,5,4.0,0.0
+memory_saving_percent,higher,16.0,StreamingLLM,5,4.0,0.0
+memory_saving_percent,higher,16.0,H2O,5,4.0,0.0
+memory_saving_percent,higher,16.0,SnapKV,5,4.0,0.0
+memory_saving_percent,higher,16.0,HQ-DEIM,5,4.0,0.0
+memory_saving_percent,higher,16.0,AW-HQDEIM,5,4.0,0.0
+memory_saving_percent,higher,16.0,Adaptive AW-HQDEIM,5,4.0,0.0
+memory_saving_percent,higher,32.0,Random,5,4.0,0.0
+memory_saving_percent,higher,32.0,StreamingLLM,5,4.0,0.0
+memory_saving_percent,higher,32.0,H2O,5,4.0,0.0
+memory_saving_percent,higher,32.0,SnapKV,5,4.0,0.0
+memory_saving_percent,higher,32.0,HQ-DEIM,5,4.0,0.0
+memory_saving_percent,higher,32.0,AW-HQDEIM,5,4.0,0.0
+memory_saving_percent,higher,32.0,Adaptive AW-HQDEIM,5,4.0,0.0
+tokens_per_second,higher,5.0,Random,5,2.4,0.5477225575051661
+tokens_per_second,higher,5.0,StreamingLLM,5,1.0,0.0
+tokens_per_second,higher,5.0,H2O,5,3.0,0.7071067811865476
+tokens_per_second,higher,5.0,SnapKV,5,3.6,0.8944271909999161
+tokens_per_second,higher,5.0,HQ-DEIM,5,5.6,0.5477225575051662
+tokens_per_second,higher,5.0,AW-HQDEIM,5,5.4,0.5477225575051662
+tokens_per_second,higher,5.0,Adaptive AW-HQDEIM,5,7.0,0.0
+tokens_per_second,higher,8.0,Random,5,2.8,0.44721359549995787
+tokens_per_second,higher,8.0,StreamingLLM,5,1.0,0.0
+tokens_per_second,higher,8.0,H2O,5,2.8,1.0954451150103321
+tokens_per_second,higher,8.0,SnapKV,5,3.4,0.8944271909999159
+tokens_per_second,higher,8.0,HQ-DEIM,5,5.2,0.44721359549995787
+tokens_per_second,higher,8.0,AW-HQDEIM,5,5.8,0.44721359549995787
+tokens_per_second,higher,8.0,Adaptive AW-HQDEIM,5,7.0,0.0
+tokens_per_second,higher,16.0,Random,5,2.6,0.5477225575051661
+tokens_per_second,higher,16.0,StreamingLLM,5,1.0,0.0
+tokens_per_second,higher,16.0,H2O,5,2.6,0.8944271909999159
+tokens_per_second,higher,16.0,SnapKV,5,3.8,0.44721359549995787
+tokens_per_second,higher,16.0,HQ-DEIM,5,6.6,0.5477225575051661
+tokens_per_second,higher,16.0,AW-HQDEIM,5,6.4,0.5477225575051661
+tokens_per_second,higher,16.0,Adaptive AW-HQDEIM,5,5.0,0.0
+tokens_per_second,higher,32.0,Random,5,2.2,0.44721359549995787
+tokens_per_second,higher,32.0,StreamingLLM,5,1.0,0.0
+tokens_per_second,higher,32.0,H2O,5,2.8,0.44721359549995787
+tokens_per_second,higher,32.0,SnapKV,5,4.0,0.0
+tokens_per_second,higher,32.0,HQ-DEIM,5,6.2,0.4472135954999579
+tokens_per_second,higher,32.0,AW-HQDEIM,5,6.8,0.4472135954999579
+tokens_per_second,higher,32.0,Adaptive AW-HQDEIM,5,5.0,0.0

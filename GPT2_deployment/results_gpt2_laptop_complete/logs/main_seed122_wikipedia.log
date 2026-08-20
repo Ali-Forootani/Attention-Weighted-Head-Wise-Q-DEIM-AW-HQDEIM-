@@ -1,0 +1,67 @@
+device: cpu
+loading frozen Hugging Face model: openai-community/gpt2
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 18621.22it/s]
+GPT-2 config: layers=12, heads=12, d_model=768, head_dim=64, vocab=50257, max_seq_len=1024
+parameters: 124,439,808; trainable: 0
+GPT-2 BPE tokens: 8,192
+[compare] method=full         W=64 M=0
+          CE=3.530383 PPL=34.1371 KL=0.000e+00 active_save_cap=0.0%
+[compare] method=random       W=64 M=5
+          CE=6.016935 PPL=410.3189 KL=2.290e+00 active_save_cap=64.1%
+[compare] method=random       W=64 M=8
+          CE=4.760213 PPL=116.7708 KL=1.106e+00 active_save_cap=62.5%
+[compare] method=random       W=64 M=16
+          CE=5.135813 PPL=170.0025 KL=1.570e+00 active_save_cap=58.3%
+[compare] method=random       W=64 M=32
+          CE=4.368474 PPL=78.9231 KL=8.173e-01 active_save_cap=50.0%
+[compare] method=streamingllm W=64 M=5
+          CE=4.401873 PPL=81.6035 KL=7.802e-01 active_save_cap=64.1%
+[compare] method=streamingllm W=64 M=8
+          CE=4.413417 PPL=82.5510 KL=7.824e-01 active_save_cap=62.5%
+[compare] method=streamingllm W=64 M=16
+          CE=4.406313 PPL=81.9667 KL=7.753e-01 active_save_cap=58.3%
+[compare] method=streamingllm W=64 M=32
+          CE=4.040387 PPL=56.8483 KL=4.248e-01 active_save_cap=50.0%
+[compare] method=h2o          W=64 M=5
+          CE=4.311764 PPL=74.5719 KL=6.979e-01 active_save_cap=64.1%
+[compare] method=h2o          W=64 M=8
+          CE=4.224923 PPL=68.3692 KL=6.126e-01 active_save_cap=62.5%
+[compare] method=h2o          W=64 M=16
+          CE=4.047820 PPL=57.2725 KL=4.533e-01 active_save_cap=58.3%
+[compare] method=h2o          W=64 M=32
+          CE=3.833343 PPL=46.2168 KL=2.612e-01 active_save_cap=50.0%
+[compare] method=snapkv       W=64 M=5
+          CE=4.305775 PPL=74.1266 KL=6.914e-01 active_save_cap=64.1%
+[compare] method=snapkv       W=64 M=8
+          CE=4.246626 PPL=69.8692 KL=6.328e-01 active_save_cap=62.5%
+[compare] method=snapkv       W=64 M=16
+          CE=3.994256 PPL=54.2854 KL=4.005e-01 active_save_cap=58.3%
+[compare] method=snapkv       W=64 M=32
+          CE=3.697441 PPL=40.3439 KL=1.277e-01 active_save_cap=50.0%
+[compare] method=qdeim_kv_headwise W=64 M=5
+          CE=5.881075 PPL=358.1941 KL=2.129e+00 active_save_cap=64.1%
+[compare] method=qdeim_kv_headwise W=64 M=8
+          CE=5.540031 PPL=254.6860 KL=1.855e+00 active_save_cap=62.5%
+[compare] method=qdeim_kv_headwise W=64 M=16
+          CE=5.093213 PPL=162.9124 KL=1.428e+00 active_save_cap=58.3%
+[compare] method=qdeim_kv_headwise W=64 M=32
+          CE=4.127342 PPL=62.0129 KL=6.119e-01 active_save_cap=50.0%
+[compare] method=aw_qdeim_kv_headwise W=64 M=5
+          CE=4.195332 PPL=66.3757 KL=5.992e-01 active_save_cap=64.1%
+[compare] method=aw_qdeim_kv_headwise W=64 M=8
+          CE=4.078797 PPL=59.0744 KL=4.895e-01 active_save_cap=62.5%
+[compare] method=aw_qdeim_kv_headwise W=64 M=16
+          CE=3.814705 PPL=45.3634 KL=2.419e-01 active_save_cap=58.3%
+[compare] method=aw_qdeim_kv_headwise W=64 M=32
+          CE=3.635640 PPL=37.9261 KL=9.222e-02 active_save_cap=50.0%
+[compare] method=adaptive_aw_hqdeim W=64 M=5
+          CE=4.195849 PPL=66.4101 KL=6.000e-01 active_save_cap=64.1% r_mean=4.81 logical_save=64.2%
+[compare] method=adaptive_aw_hqdeim W=64 M=8
+          CE=4.079882 PPL=59.1385 KL=4.928e-01 active_save_cap=62.5% r_mean=7.05 logical_save=63.0%
+[compare] method=adaptive_aw_hqdeim W=64 M=16
+          CE=3.911330 PPL=49.9654 KL=3.348e-01 active_save_cap=58.3% r_mean=9.41 logical_save=61.8%
+[compare] method=adaptive_aw_hqdeim W=64 M=32
+          CE=3.903700 PPL=49.5856 KL=3.263e-01 active_save_cap=50.0% r_mean=9.51 logical_save=61.7%
+[adapter-check] full custom-step vs HF reference: KL=0.000e+00, logit_MSE=1.647e-07
+saved: /home/forootani/Documents/TUWS/Q-DEIM_KV/GPT2_deployment/results_gpt2_laptop_complete/main_M_sweep/seed_122/wikipedia/kv_cache_comparison.csv

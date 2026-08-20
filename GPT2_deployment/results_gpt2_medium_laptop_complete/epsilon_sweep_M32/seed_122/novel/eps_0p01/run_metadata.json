@@ -1,0 +1,9 @@
+{
+  "M": 32,
+  "W": 64,
+  "adaptive_min_rank": 1,
+  "adaptive_rom_eps": 0.01,
+  "model_name": "openai-community/gpt2-medium",
+  "note_on_seeds": "GPT-2 weights are fixed. Seeds affect stochastic cache policies (notably random reservoir), not model initialization/training.",
+  "seed": 122
+}

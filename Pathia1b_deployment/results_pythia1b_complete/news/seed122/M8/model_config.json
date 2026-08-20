@@ -1,0 +1,69 @@
+{
+  "benchmark_config": {
+    "adaptive_min_rank": 1,
+    "adaptive_rom_eps": 0.01,
+    "aw_qdeim_eps": 1e-08,
+    "d_model": 2048,
+    "dropout": 0.0,
+    "ff_mult": 4.0,
+    "historical_budget": 8,
+    "local_window": 64,
+    "max_seq_len": 2048,
+    "num_heads": 8,
+    "num_layers": 16,
+    "snapkv_kernel_size": 5,
+    "vocab_size": 50304
+  },
+  "dtype": "torch.float32",
+  "frozen": true,
+  "hf_config": {
+    "_name_or_path": "EleutherAI/pythia-1b",
+    "architectures": [
+      "GPTNeoXForCausalLM"
+    ],
+    "attention_bias": true,
+    "attention_dropout": 0.0,
+    "bos_token_id": 0,
+    "chunk_size_feed_forward": 0,
+    "classifier_dropout": 0.1,
+    "dtype": "float32",
+    "eos_token_id": 0,
+    "hidden_act": "gelu",
+    "hidden_dropout": 0.0,
+    "hidden_size": 2048,
+    "id2label": {
+      "0": "LABEL_0",
+      "1": "LABEL_1"
+    },
+    "initializer_range": 0.02,
+    "intermediate_size": 8192,
+    "is_decoder": false,
+    "is_encoder_decoder": false,
+    "label2id": {
+      "LABEL_0": 0,
+      "LABEL_1": 1
+    },
+    "layer_norm_eps": 1e-05,
+    "max_position_embeddings": 2048,
+    "model_type": "gpt_neox",
+    "num_attention_heads": 8,
+    "num_hidden_layers": 16,
+    "output_attentions": false,
+    "output_hidden_states": false,
+    "pad_token_id": null,
+    "problem_type": null,
+    "return_dict": true,
+    "rope_parameters": {
+      "partial_rotary_factor": 0.25,
+      "rope_theta": 10000,
+      "rope_type": "default"
+    },
+    "tie_word_embeddings": false,
+    "transformers_version": "5.14.1",
+    "use_cache": true,
+    "use_parallel_residual": true,
+    "vocab_size": 50304
+  },
+  "model_name": "EleutherAI/pythia-1b",
+  "tokenizer": "GPTNeoXTokenizer"
+}

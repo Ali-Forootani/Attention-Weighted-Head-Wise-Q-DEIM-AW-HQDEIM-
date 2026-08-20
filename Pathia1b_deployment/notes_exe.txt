@@ -1,0 +1,18 @@
+python qdeim_kv_cache_comparison_pythia1b.py \
+  --model_name EleutherAI/pythia-1b \
+  --text_file novel.txt \
+  --max_tokens 4096 \
+  --methods --methods full,random,streamingllm,h2o,snapkv,qdeim_kv_headwise,aw_qdeim_kv_headwise,adaptive_aw_hqdeim \
+  --block_size 192 \
+  --batch_size 1 \
+  --local_window 64 \
+  --historical_budget 32 \
+  --eval_max_batches 1 \
+  --report_length 192 \
+  --cpu \
+  --compare \
+  --skip_generation \
+  --no_plot \
+  --save_dir results_pythia1b_smoke_M32
+
+--methods full,random,streamingllm,h2o,snapkv,qdeim_kv_headwise,aw_qdeim_kv_headwise,adaptive_aw_hqdeim

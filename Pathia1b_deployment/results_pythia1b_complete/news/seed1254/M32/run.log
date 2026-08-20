@@ -1,0 +1,25 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+device: cpu
+loading frozen Hugging Face model: EleutherAI/pythia-1b
+Loading weights:   0%|          | 0/196 [00:00<?, ?it/s]Loading weights:  55%|█████▌    | 108/196 [00:00<00:00, 1075.85it/s]Loading weights: 100%|██████████| 196/196 [00:00<00:00, 1163.86it/s]
+Pythia config: layers=16, heads=8, d_model=2048, head_dim=256, vocab=50304, max_seq_len=2048
+parameters: 1,011,781,632; trainable: 0
+Pythia tokenizer tokens: 4,096
+[compare] method=full         W=64 M=0
+          CE=3.668208 PPL=39.1816 KL=0.000e+00 active_save_cap=0.0%
+[compare] method=random       W=64 M=32
+          CE=3.913316 PPL=50.0647 KL=2.593e-01 active_save_cap=50.0%
+[compare] method=streamingllm W=64 M=32
+          CE=3.927243 PPL=50.7668 KL=2.095e-01 active_save_cap=50.0%
+[compare] method=h2o          W=64 M=32
+          CE=3.802580 PPL=44.8167 KL=1.084e-01 active_save_cap=50.0%
+[compare] method=snapkv       W=64 M=32
+          CE=3.830543 PPL=46.0875 KL=1.361e-01 active_save_cap=50.0%
+[compare] method=qdeim_kv_headwise W=64 M=32
+          CE=3.984190 PPL=53.7417 KL=3.331e-01 active_save_cap=50.0%
+[compare] method=aw_qdeim_kv_headwise W=64 M=32
+          CE=3.780989 PPL=43.8594 KL=9.502e-02 active_save_cap=50.0%
+[compare] method=adaptive_aw_hqdeim W=64 M=32
+          CE=4.020234 PPL=55.7141 KL=3.063e-01 active_save_cap=50.0% r_mean=10.89 logical_save=61.0%
+[adapter-check] full custom-step vs HF reference: KL=0.000e+00, logit_MSE=1.194e-11
+saved: results_pythia1b_complete/news/seed1254/M32/kv_cache_comparison.csv

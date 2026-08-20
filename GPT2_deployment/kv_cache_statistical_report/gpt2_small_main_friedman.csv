@@ -1,0 +1,21 @@
+metric,direction,M,n_datasets,n_methods,methods,friedman_chi2,friedman_pvalue
+cross_entropy,lower,5.0,5,7,Random | StreamingLLM | H2O | SnapKV | HQ-DEIM | AW-HQDEIM | Adaptive AW-HQDEIM,23.828571428571422,0.0005615629971769786
+cross_entropy,lower,8.0,5,7,Random | StreamingLLM | H2O | SnapKV | HQ-DEIM | AW-HQDEIM | Adaptive AW-HQDEIM,21.599999999999994,0.0014304131791913791
+cross_entropy,lower,16.0,5,7,Random | StreamingLLM | H2O | SnapKV | HQ-DEIM | AW-HQDEIM | Adaptive AW-HQDEIM,21.08571428571429,0.001770676992018876
+cross_entropy,lower,32.0,5,7,Random | StreamingLLM | H2O | SnapKV | HQ-DEIM | AW-HQDEIM | Adaptive AW-HQDEIM,19.80000000000001,0.0030057143285751667
+kl_full_to_method,lower,5.0,5,7,Random | StreamingLLM | H2O | SnapKV | HQ-DEIM | AW-HQDEIM | Adaptive AW-HQDEIM,24.171428571428578,0.0004856626500169065
+kl_full_to_method,lower,8.0,5,7,Random | StreamingLLM | H2O | SnapKV | HQ-DEIM | AW-HQDEIM | Adaptive AW-HQDEIM,25.457142857142856,0.0002809121641634661
+kl_full_to_method,lower,16.0,5,7,Random | StreamingLLM | H2O | SnapKV | HQ-DEIM | AW-HQDEIM | Adaptive AW-HQDEIM,24.685714285714283,0.000390360192507139
+kl_full_to_method,lower,32.0,5,7,Random | StreamingLLM | H2O | SnapKV | HQ-DEIM | AW-HQDEIM | Adaptive AW-HQDEIM,28.285714285714278,8.30062267185576e-05
+logit_mse,lower,5.0,5,7,Random | StreamingLLM | H2O | SnapKV | HQ-DEIM | AW-HQDEIM | Adaptive AW-HQDEIM,26.228571428571428,0.0002018368643229721
+logit_mse,lower,8.0,5,7,Random | StreamingLLM | H2O | SnapKV | HQ-DEIM | AW-HQDEIM | Adaptive AW-HQDEIM,25.542857142857144,0.00027080144232296215
+logit_mse,lower,16.0,5,7,Random | StreamingLLM | H2O | SnapKV | HQ-DEIM | AW-HQDEIM | Adaptive AW-HQDEIM,25.02857142857144,0.00033732024330017954
+logit_mse,lower,32.0,5,7,Random | StreamingLLM | H2O | SnapKV | HQ-DEIM | AW-HQDEIM | Adaptive AW-HQDEIM,24.342857142857156,0.00045159346263831467
+memory_saving_percent,higher,5.0,5,7,Random | StreamingLLM | H2O | SnapKV | HQ-DEIM | AW-HQDEIM | Adaptive AW-HQDEIM,0.0,1.0
+memory_saving_percent,higher,8.0,5,7,Random | StreamingLLM | H2O | SnapKV | HQ-DEIM | AW-HQDEIM | Adaptive AW-HQDEIM,0.0,1.0
+memory_saving_percent,higher,16.0,5,7,Random | StreamingLLM | H2O | SnapKV | HQ-DEIM | AW-HQDEIM | Adaptive AW-HQDEIM,0.0,1.0
+memory_saving_percent,higher,32.0,5,7,Random | StreamingLLM | H2O | SnapKV | HQ-DEIM | AW-HQDEIM | Adaptive AW-HQDEIM,0.0,1.0
+tokens_per_second,higher,5.0,5,7,Random | StreamingLLM | H2O | SnapKV | HQ-DEIM | AW-HQDEIM | Adaptive AW-HQDEIM,27.599999999999994,0.00011173977443969423
+tokens_per_second,higher,8.0,5,7,Random | StreamingLLM | H2O | SnapKV | HQ-DEIM | AW-HQDEIM | Adaptive AW-HQDEIM,28.457142857142856,7.704898843558694e-05
+tokens_per_second,higher,16.0,5,7,Random | StreamingLLM | H2O | SnapKV | HQ-DEIM | AW-HQDEIM | Adaptive AW-HQDEIM,27.85714285714286,9.996527077090541e-05
+tokens_per_second,higher,32.0,5,7,Random | StreamingLLM | H2O | SnapKV | HQ-DEIM | AW-HQDEIM | Adaptive AW-HQDEIM,28.19999999999999,8.615336725177673e-05

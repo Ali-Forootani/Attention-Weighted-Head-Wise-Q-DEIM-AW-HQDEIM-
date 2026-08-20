@@ -1,0 +1,6 @@
+metric,direction,method,n_datasets,n_epsilon_values,epsilon_values,friedman_chi2,friedman_pvalue
+cross_entropy,lower,Adaptive AW-HQDEIM,5,6,0.001 | 0.0025 | 0.005 | 0.01 | 0.02 | 0.05,25.0,0.0001393337911856263
+kl_full_to_method,lower,Adaptive AW-HQDEIM,5,6,0.001 | 0.0025 | 0.005 | 0.01 | 0.02 | 0.05,25.0,0.0001393337911856263
+logit_mse,lower,Adaptive AW-HQDEIM,5,6,0.001 | 0.0025 | 0.005 | 0.01 | 0.02 | 0.05,11.742857142857133,0.03848626740959349
+adaptive_order_mean,lower,Adaptive AW-HQDEIM,5,6,0.001 | 0.0025 | 0.005 | 0.01 | 0.02 | 0.05,25.0,0.0001393337911856263
+empirical_logical_memory_saving_percent,higher,Adaptive AW-HQDEIM,5,6,0.001 | 0.0025 | 0.005 | 0.01 | 0.02 | 0.05,25.0,0.0001393337911856263

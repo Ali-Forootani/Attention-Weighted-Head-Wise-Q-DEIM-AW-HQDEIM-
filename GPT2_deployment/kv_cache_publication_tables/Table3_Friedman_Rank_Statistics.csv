@@ -1,0 +1,9 @@
+Model,M,N datasets,N methods,Friedman χ²,p-value,Kendall W,Best mean-rank method,Best mean rank,AW-HQDEIM mean rank,Adaptive AW-HQDEIM mean rank,Complete rank order
+GPT-2 Small,5,5,7,23.8286,0.0006,0.7943,AW-HQDEIM,1.6,1.6,2.6,AW-HQDEIM (1.60) < Adaptive AW-HQDEIM (2.60) < H2O (2.80) < SnapKV (3.80) < StreamingLLM (4.20) < Random (6.00) < HQ-DEIM (7.00)
+GPT-2 Small,8,5,7,21.2571,0.0016,0.7086,AW-HQDEIM,2.0,2.0,2.6,AW-HQDEIM (2.00) < Adaptive AW-HQDEIM (2.60) < H2O (3.00) < StreamingLLM (3.60) < SnapKV (3.80) < Random (6.20) < HQ-DEIM (6.80)
+GPT-2 Small,16,5,7,21.0857,0.0018,0.7029,AW-HQDEIM,2.0,2.0,3.0,AW-HQDEIM (2.00) < SnapKV (3.00) < Adaptive AW-HQDEIM (3.00) < H2O (3.20) < StreamingLLM (3.80) < Random (6.00) < HQ-DEIM (7.00)
+GPT-2 Small,32,5,7,19.8,0.0030,0.66,AW-HQDEIM,2.0,2.0,4.4,AW-HQDEIM (2.00) < SnapKV (2.60) < H2O (3.20) < StreamingLLM (3.20) < Adaptive AW-HQDEIM (4.40) < Random (5.80) < HQ-DEIM (6.80)
+GPT-2 Medium,5,5,7,24.9429,0.0003,0.8314,AW-HQDEIM,1.4,1.4,2.4,AW-HQDEIM (1.40) < Adaptive AW-HQDEIM (2.40) < StreamingLLM (3.20) < SnapKV (3.60) < H2O (4.40) < HQ-DEIM (6.00) < Random (7.00)
+GPT-2 Medium,8,5,7,24.3429,0.0005,0.8114,SnapKV,1.8,1.8,4.0,SnapKV (1.80) < AW-HQDEIM (1.80) < H2O (3.40) < StreamingLLM (4.00) < Adaptive AW-HQDEIM (4.00) < HQ-DEIM (6.20) < Random (6.80)
+GPT-2 Medium,16,5,7,26.2286,0.0002,0.8743,SnapKV,1.4,2.6,5.0,SnapKV (1.40) < AW-HQDEIM (2.60) < StreamingLLM (2.80) < H2O (3.20) < Adaptive AW-HQDEIM (5.00) < Random (6.20) < HQ-DEIM (6.80)
+GPT-2 Medium,32,5,7,27.1714,0.0001,0.9057,AW-HQDEIM,1.6,1.6,5.2,AW-HQDEIM (1.60) < SnapKV (2.00) < H2O (2.40) < StreamingLLM (4.00) < Adaptive AW-HQDEIM (5.20) < Random (6.20) < HQ-DEIM (6.60)

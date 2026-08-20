@@ -1,0 +1,15 @@
+device: cpu
+loading frozen Hugging Face model: openai-community/gpt2-medium
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/292 [00:00<?, ?it/s]Loading weights: 100%|██████████| 292/292 [00:00<00:00, 21933.75it/s]
+GPT-2 config: layers=24, heads=16, d_model=1024, head_dim=64, vocab=50257, max_seq_len=1024
+parameters: 354,823,168; trainable: 0
+GPT-2 BPE tokens: 8,192
+[compare] method=full         W=64 M=0
+          CE=4.039706 PPL=56.8096 KL=3.268e-08 active_save_cap=0.0%
+[compare] method=aw_qdeim_kv_headwise W=64 M=32
+          CE=4.057339 PPL=57.8202 KL=6.595e-03 active_save_cap=50.0%
+[compare] method=adaptive_aw_hqdeim W=64 M=32
+          CE=5.594934 PPL=269.0600 KL=1.540e+00 active_save_cap=50.0% r_mean=3.08 logical_save=65.1%
+[adapter-check] full custom-step vs HF reference: KL=3.268e-08, logit_MSE=1.245e-08
+saved: /home/forootani/Documents/TUWS/Q-DEIM_KV/GPT2_deployment/results_gpt2_medium_laptop_complete/epsilon_sweep_M32/seed_1254/scientific/eps_0p05/kv_cache_comparison.csv

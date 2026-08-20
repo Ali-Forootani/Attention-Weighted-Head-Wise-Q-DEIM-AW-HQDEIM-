@@ -1,0 +1,25 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+device: cpu
+loading frozen Hugging Face model: openai-community/gpt2
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 24146.45it/s]
+GPT-2 config: layers=12, heads=12, d_model=768, head_dim=64, vocab=50257, max_seq_len=1024
+parameters: 124,439,808; trainable: 0
+GPT-2 BPE tokens: 4,096
+[compare] method=full         W=64 M=0
+          CE=4.643938 PPL=103.9529 KL=0.000e+00 active_save_cap=0.0%
+[compare] method=random       W=64 M=5
+          CE=4.929601 PPL=138.3243 KL=3.133e-01 active_save_cap=28.1%
+[compare] method=streamingllm W=64 M=5
+          CE=4.639178 PPL=103.4593 KL=3.902e-03 active_save_cap=28.1%
+[compare] method=h2o          W=64 M=5
+          CE=4.629621 PPL=102.4752 KL=3.299e-03 active_save_cap=28.1%
+[compare] method=snapkv       W=64 M=5
+          CE=4.638757 PPL=103.4157 KL=6.198e-03 active_save_cap=28.1%
+[compare] method=qdeim_kv_headwise W=64 M=5
+          CE=5.217584 PPL=184.4879 KL=6.911e-01 active_save_cap=28.1%
+[compare] method=aw_qdeim_kv_headwise W=64 M=5
+          CE=4.629855 PPL=102.4992 KL=2.891e-03 active_save_cap=28.1%
+[compare] method=adaptive_aw_hqdeim W=64 M=5
+          CE=4.630852 PPL=102.6014 KL=2.957e-03 active_save_cap=28.1% r_mean=4.22 logical_save=28.9%
+[adapter-check] full custom-step vs HF reference: KL=0.000e+00, logit_MSE=3.917e-09
+saved: results_gpt2_cpu_smoke/W64_M5/kv_cache_comparison.csv
