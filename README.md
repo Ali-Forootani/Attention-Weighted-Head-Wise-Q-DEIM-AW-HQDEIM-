@@ -52,9 +52,7 @@ historical states, independently of the total generated sequence length.
 For attention head $h$, each historical token is represented by its joint key-value feature
 
 $$
-\mathbf{x}_i^{(h)}
-=
-\begin{bmatrix}
+\mathbf{x}_i^{(h)} = \begin{bmatrix}
 \mathbf{k}_i^{(h)} \\
 \mathbf{v}_i^{(h)}
 \end{bmatrix}.
@@ -63,9 +61,7 @@ $$
 AW-HQDEIM weights this feature using the token's accumulated causal-attention relevance:
 
 $$
-\widetilde{\mathbf{x}}_i^{(h)}
-=
-\sqrt{a_i^{(h)}+\varepsilon_a}
+\widetilde{\mathbf{x}}_i^{(h)} = \sqrt{a_i^{(h)}+\varepsilon_a}
 \begin{bmatrix}
 \mathbf{k}_i^{(h)} \\
 \mathbf{v}_i^{(h)}
