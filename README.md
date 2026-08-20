@@ -482,7 +482,7 @@ The comparison scripts report quantities including:
 - next-token cross-entropy,
 - perplexity,
 - relative perplexity degradation,
-- \(D_{\mathrm{KL}}(\text{Full}\Vert\text{Compressed})\),
+- $D_{\mathrm{KL}}(\text{Full}\Vert\text{Compressed})$,
 - logit mean-squared error relative to Full,
 - active KV-cache memory,
 - KV-cache compression ratio,
