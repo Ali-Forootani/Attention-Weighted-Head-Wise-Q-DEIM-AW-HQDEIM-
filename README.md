@@ -22,31 +22,31 @@ During autoregressive generation, the KV cache grows linearly with sequence leng
 
 The proposed framework decomposes the active cache into
 
-\[
+$$
 \mathcal{A}_t^{(\ell,h)}
 =
 \mathcal{R}_t
 \cup
 \mathcal{S}_t^{(\ell,h)},
-\]
+$$
 
 where:
 
-- \(\mathcal{R}_t\) is an exact recent window of size at most \(W\),
-- \(\mathcal{S}_t^{(\ell,h)}\) is a set of at most \(M\) historical landmarks for layer \(\ell\) and attention head \(h\).
+- $\mathcal{R}_t$ is an exact recent window of size at most $W$,
+- $\mathcal{S}_t^{(\ell,h)}$ is a set of at most $M$ historical landmarks for layer $\ell$ and attention head $h$.
 
 Therefore,
 
-\[
+$$
 \left|\mathcal{A}_t^{(\ell,h)}\right|
 \leq W + M.
-\]
+$$
 
-Once the historical budget is saturated, each Q-DEIM reselection operates only on the previously retained \(M\) landmarks plus the newly evicted recent token. Hence, the candidate set contains at most
+Once the historical budget is saturated, each Q-DEIM reselection operates only on the previously retained $M$ landmarks plus the newly evicted recent token. Hence, the candidate set contains at most
 
-\[
+$$
 M+1
-\]
+$$
 
 historical states, independently of the total generated sequence length.
 
@@ -54,20 +54,20 @@ historical states, independently of the total generated sequence length.
 
 ## Main Idea: AW-HQDEIM
 
-For attention head \(h\), each historical token is represented by its joint key-value feature
+For attention head $h$, each historical token is represented by its joint key-value feature
 
-\[
+$$
 \mathbf{x}_i^{(h)}
 =
 \begin{bmatrix}
 \mathbf{k}_i^{(h)} \\
 \mathbf{v}_i^{(h)}
 \end{bmatrix}.
-\]
+$$
 
 AW-HQDEIM weights this feature using the token's accumulated causal-attention relevance:
 
-\[
+$$
 \widetilde{\mathbf{x}}_i^{(h)}
 =
 \sqrt{a_i^{(h)}+\varepsilon_a}
@@ -75,7 +75,7 @@ AW-HQDEIM weights this feature using the token's accumulated causal-attention re
 \mathbf{k}_i^{(h)} \\
 \mathbf{v}_i^{(h)}
 \end{bmatrix}.
-\]
+$$
 
 For each head independently:
 
@@ -83,7 +83,7 @@ For each head independently:
 2. Compute its compact SVD.
 3. Retain the dominant left-singular subspace.
 4. Apply column-pivoted QR to the transpose of that basis.
-5. Use the first \(M\) Q-DEIM pivots as historical token indices.
+5. Use the first $M$ Q-DEIM pivots as historical token indices.
 6. Store the **original selected keys and values**.
 
 No synthetic KV reconstruction is used. The selected original KV states are supplied directly to the standard attention mechanism.
@@ -92,13 +92,13 @@ No synthetic KV reconstruction is used. The selected original KV states are supp
 
 ## Adaptive AW-HQDEIM
 
-The adaptive-order extension does not force every layer and head to retain exactly \(M\) historical landmarks.
+The adaptive-order extension does not force every layer and head to retain exactly $M$ historical landmarks.
 
 Instead, it determines an order
 
-\[
+$$
 r_t^{(\ell,h)} \leq M_{\max}
-\]
+$$
 
 from the singular-value spectrum of the attention-weighted historical KV matrix.
 
@@ -122,7 +122,7 @@ The experimental code supports several KV-cache policies.
 | `h2o` | Recent window + cumulative-attention heavy hitters |
 | `snapkv` | Observation-window attention voting with local pooling |
 | `qdeim_k` | Q-DEIM landmark selection using keys only |
-| `qdeim_kv` | Q-DEIM landmark selection using joint \([K,V]\) features |
+| `qdeim_kv` | Q-DEIM landmark selection using joint $[K,V]$ features |
 | `acl_qdeim_kv` | Attention-calibrated locality + Q-DEIM |
 | `qdeim_kv_headwise` | Head-wise Q-DEIM on joint KV geometry |
 | `aw_qdeim_kv_headwise` | **AW-HQDEIM** |
@@ -223,13 +223,13 @@ The pretrained-model experiments follow a common frozen-model comparison protoco
 
 | Parameter | Value |
 |---|---:|
-| Recent window \(W\) | 64 |
-| Evaluation length \(T\) | 192 |
+| Recent window $W$ | 64 |
+| Evaluation length $T$ | 192 |
 | Batch size | 1 |
 | Report length | 192 |
-| Attention-weight stabilizer \(\varepsilon_a\) | \(10^{-8}\) |
+| Attention-weight stabilizer $\varepsilon_a$ | $10^{-8}$ |
 | SnapKV pooling kernel | 5 |
-| Adaptive ROM tolerance \(\varepsilon_{\mathrm{ROM}}\) | \(10^{-2}\) |
+| Adaptive ROM tolerance $\varepsilon_{\mathrm{ROM}}$ | $10^{-2}$ |
 | Minimum adaptive rank | 1 |
 | Arithmetic | FP32 |
 | Reference parameters | Frozen |
@@ -271,11 +271,11 @@ The GPT-2 experiments evaluate:
 
 The main historical-budget sweep is
 
-\[
+$$
 M \in \{5,8,16,32\}.
-\]
+$$
 
-The paper protocol uses at most 8192 tokenized positions from each corpus and evaluates one \(T=192\) block for each dataset-seed configuration.
+The paper protocol uses at most 8192 tokenized positions from each corpus and evaluates one $T=192$ block for each dataset-seed configuration.
 
 ### Example AW-HQDEIM comparison
 
@@ -578,38 +578,38 @@ $$
 2bLd(W+M).
 $$
 
-For a sequence of length \(T\), the asymptotic active-cache ratio is approximately
+For a sequence of length $T$, the asymptotic active-cache ratio is approximately
 
-\[
+$$
 R_{\mathrm{KV}}
 =
 \frac{W+M}{T}.
-\]
+$$
 
 The corresponding memory saving is
 
-\[
+$$
 S_{\mathrm{KV}}
 =
 100
 \left(
 1-\frac{W+M}{T}
 \right)\%.
-\]
+$$
 
 Full causal attention has cumulative attention complexity of approximately
 
-\[
+$$
 \mathcal{O}(dT^2),
-\]
+$$
 
 whereas bounded attention over the compressed cache has cumulative cost
 
-\[
+$$
 \mathcal{O}\!\left(dT(W+M)\right).
-\]
+$$
 
-After the historical budget is saturated, the Q-DEIM reselection problem contains only \(M+1\) candidate rows, so the size of the compression problem does not grow with total sequence length.
+After the historical budget is saturated, the Q-DEIM reselection problem contains only $M+1$ candidate rows, so the size of the compression problem does not grow with total sequence length.
 
 ---
 
@@ -628,7 +628,7 @@ The repository implements common-budget research versions of several published c
 In particular:
 
 - the H2O implementation follows the heavy-hitter principle using cumulative attention mass;
-- the SnapKV implementation is adapted to a bounded streaming autoregressive setting so that it can be evaluated under the same \(W+M\) cache budget as the other methods;
+- the SnapKV implementation is adapted to a bounded streaming autoregressive setting so that it can be evaluated under the same $W+M$ cache budget as the other methods;
 - these implementations are intended for controlled comparative experiments and are not copies of the original authors' repositories.
 
 ---
@@ -637,8 +637,8 @@ In particular:
 
 - Use the same tokenizer and evaluation text for Full and compressed methods.
 - Do not fine-tune the pretrained reference model during cache-policy comparison.
-- Keep \(W\), \(M\), sequence length, and evaluation blocks identical across competing fixed-budget methods.
-- For Adaptive AW-HQDEIM, interpret \(M\) as \(M_{\max}\), not the realized historical order.
+- Keep $W$, $M$, sequence length, and evaluation blocks identical across competing fixed-budget methods.
+- For Adaptive AW-HQDEIM, interpret $M$ as $M_{\max}$, not the realized historical order.
 - Record the realized adaptive order when comparing logical memory consumption.
 - Ensure `local_window < block_size`; otherwise no token leaves the recent window during evaluation and the historical compression policies are not meaningfully exercised.
 - Pythia-2.8B can require substantial host memory even when evaluation is performed on CPU.
