@@ -23,11 +23,7 @@ During autoregressive generation, the KV cache grows linearly with sequence leng
 The proposed framework decomposes the active cache into
 
 $$
-\mathcal{A}_t^{(\ell,h)}
-=
-\mathcal{R}_t
-\cup
-\mathcal{S}_t^{(\ell,h)},
+\mathcal{A}_t^{(\ell,h)} = \mathcal{R}_t \cup \mathcal{S}_t^{(\ell,h)},
 $$
 
 where:
@@ -38,8 +34,7 @@ where:
 Therefore,
 
 $$
-\left|\mathcal{A}_t^{(\ell,h)}\right|
-\leq W + M.
+\left|\mathcal{A}_t^{(\ell,h)}\right| \leq W + M.
 $$
 
 Once the historical budget is saturated, each Q-DEIM reselection operates only on the previously retained $M$ landmarks plus the newly evicted recent token. Hence, the candidate set contains at most
@@ -496,14 +491,7 @@ The comparison scripts report quantities including:
 The relative perplexity degradation is
 
 $$
-\Delta \mathrm{PPL}(\%)
-=
-100
-\left(
-\frac{\mathrm{PPL}_{\mathrm{method}}}
-{\mathrm{PPL}_{\mathrm{Full}}}
--1
-\right).
+\Delta \mathrm{PPL}(\%) = 100 \left(\frac{\mathrm{PPL}_{\mathrm{method}}}{\mathrm{PPL}_{\mathrm{Full}}}-1\right).
 $$
 
 ---
