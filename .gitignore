@@ -1,2 +1,6 @@
-/CPU_deployment/
+# Ignore all subdirectories inside CPU_deployment
+/CPU_deployment/*/
+
+# Ignore extra files directory completely
 /extra_files/
+
